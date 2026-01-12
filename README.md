@@ -28,7 +28,6 @@ This repository contains my **Data Structures & Algorithms** practice from **Cod
 | [K-th Largest Sum Subarray](https://www.codingninjas.com/studio/problems/k-th-largest-sum-subarray_983640) | Easy |
 | [Print Like A Wave](https://www.codingninjas.com/studio/problems/print-like-a-wave_893268) | Easy |
 | [Sum Of Two Arrays](https://www.codingninjas.com/studio/problems/sum-of-two-arrays_893186) | Easy |
-
 | [3Sum](https://www.codingninjas.com/studio/problems/triplets-with-given-sum_893028) | Moderate |
 
 ---
@@ -80,7 +79,6 @@ This repository contains my **Data Structures & Algorithms** practice from **Cod
 | [Insert An Element At Its Bottom In Stack](https://www.codingninjas.com/studio/problems/insert-an-element-at-its-bottom-in-a-given-stack_985275) | Easy |
 | [Reverse Stack Using Recursion](https://www.codingninjas.com/studio/problems/reverse-stack-using-recursion_631875) | Easy |
 | [Minimum Cost To Make String Valid](https://www.codingninjas.com/studio/problems/minimum-cost-to-make-string-valid_1170520) | Moderate |
-
 | [Two Stacks](https://www.codingninjas.com/studio/problems/two-stacks_983634) | Moderate |
 | [Next Smaller Element](https://www.codingninjas.com/studio/problems/next-smaller-element_1112581) | Moderate |
 | [Design Stack with getMin()](https://www.codingninjas.com/studio/problems/design-a-stack-that-supports-getmin-in-o-1-time-and-o-1-extra-space_842465) | Moderate |
@@ -124,7 +122,6 @@ This repository contains my **Data Structures & Algorithms** practice from **Cod
 | [Articulation Points](https://www.naukri.com/code360/problems/articulation-points-in-graph_920471) | Moderate |
 | [Shortest Path in Directed Acyclic Graph](https://www.naukri.com/code360/problems/shortest-path-in-directed-acyclic-graph_981295) | Moderate |
 | [Minimum Spanning Tree](https://www.naukri.com/code360/problems/minimum-spanning-tree_920443) | Moderate |
-
 | [Strongly Connected Components](https://www.naukri.com/code360/problems/count-strongly-connected-components-kosaraju-s-algorithm_1171151) | Hard |
 
 ---
@@ -147,8 +144,6 @@ This repository contains my **Data Structures & Algorithms** practice from **Cod
 | [Painter's Partition Problem](https://www.codingninjas.com/studio/problems/painters-partition-problem_1082357) | Medium |
 | [Allocate Books](https://www.codingninjas.com/studio/problems/allocate-books_1090540) | Medium |
 | [Aggressive Cows](https://www.codingninjas.com/studio/problems/aggressive-cows_1082559) | Medium |
-
-
 | [N Stacks In An Array](https://www.codingninjas.com/studio/problems/n-stacks-in-an-array_1169461) | Hard |
 | [Median in a Stream](https://www.codingninjas.com/studio/problems/median-in-a-stream_975268) | Hard |
 | [Implement Trie](https://www.codingninjas.com/studio/problems/implement-trie_631356) | Hard |
